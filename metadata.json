@@ -1,0 +1,6 @@
+{
+  "name": "Legal PII Redactor",
+  "description": "On-device AI contract redaction tool using WebGPU and Transformers.js",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
